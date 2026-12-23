@@ -1,0 +1,1299 @@
+[
+  {
+    "id": "c1",
+    "title": "Fundamentals",
+    "sections": [
+      {
+        "id": "c1s1",
+        "title": "Numbers",
+        "words": []
+      },
+      {
+        "id": "c1s2",
+        "title": "Ordinal numbers",
+        "words": []
+      },
+      {
+        "id": "c1s3",
+        "title": "Days of the week",
+        "words": []
+      },
+      {
+        "id": "c1s4",
+        "title": "Months of the year",
+        "words": []
+      },
+      {
+        "id": "c1s5",
+        "title": "Seasons",
+        "words": []
+      },
+      {
+        "id": "c1s6",
+        "title": "Dates",
+        "words": []
+      },
+      {
+        "id": "c1s7",
+        "title": "Time",
+        "words": []
+      },
+      {
+        "id": "c1s8",
+        "title": "Colors",
+        "words": []
+      },
+      {
+        "id": "c1s9",
+        "title": "Shapes",
+        "words": []
+      },
+      {
+        "id": "c1s10",
+        "title": "Measurements",
+        "words": []
+      },
+      {
+        "id": "c1s11",
+        "title": "Directions",
+        "words": []
+      },
+      {
+        "id": "c1s12",
+        "title": "Greetings and farewells",
+        "words": []
+      },
+      {
+        "id": "c1s13",
+        "title": "Common expressions",
+        "words": []
+      },
+      {
+        "id": "c1s14",
+        "title": "Question words",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "c2",
+    "title": "People and relationships",
+    "sections": [
+      {
+        "id": "c2s1",
+        "title": "Family members",
+        "words": []
+      },
+      {
+        "id": "c2s2",
+        "title": "Extended family",
+        "words": []
+      },
+      {
+        "id": "c2s3",
+        "title": "Friends",
+        "words": []
+      },
+      {
+        "id": "c2s4",
+        "title": "Romantic relationships",
+        "words": []
+      },
+      {
+        "id": "c2s5",
+        "title": "Marriage and divorce",
+        "words": []
+      },
+      {
+        "id": "c2s6",
+        "title": "Physical appearance",
+        "words": []
+      },
+      {
+        "id": "c2s7",
+        "title": "Personality traits",
+        "words": []
+      },
+      {
+        "id": "c2s8",
+        "title": "Emotions and feelings",
+        "words": []
+      },
+      {
+        "id": "c2s9",
+        "title": "Social interactions",
+        "words": []
+      },
+      {
+        "id": "c2s10",
+        "title": "Nationalities",
+        "words": []
+      },
+      {
+        "id": "c2s11",
+        "title": "Languages",
+        "words": []
+      },
+      {
+        "id": "c2s12",
+        "title": "Professions",
+        "words": []
+      },
+      {
+        "id": "c2s13",
+        "title": "Stages of life",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "c3",
+    "title": "Body and health",
+    "sections": [
+      {
+        "id": "c3s1",
+        "title": "Body parts",
+        "words": []
+      },
+      {
+        "id": "c3s2",
+        "title": "Facial features",
+        "words": []
+      },
+      {
+        "id": "c3s3",
+        "title": "Internal organs",
+        "words": []
+      },
+      {
+        "id": "c3s4",
+        "title": "Senses",
+        "words": []
+      },
+      {
+        "id": "c3s5",
+        "title": "Illnesses",
+        "words": []
+      },
+      {
+        "id": "c3s6",
+        "title": "Symptoms",
+        "words": []
+      },
+      {
+        "id": "c3s7",
+        "title": "Injuries",
+        "words": []
+      },
+      {
+        "id": "c3s8",
+        "title": "Medical treatments",
+        "words": []
+      },
+      {
+        "id": "c3s9",
+        "title": "Medications",
+        "words": []
+      },
+      {
+        "id": "c3s10",
+        "title": "Mental health",
+        "words": []
+      },
+      {
+        "id": "c3s11",
+        "title": "Personal hygiene",
+        "words": []
+      },
+      {
+        "id": "c3s12",
+        "title": "Fitness and exercise",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "c4",
+    "title": "Food and drink",
+    "sections": [
+      {
+        "id": "c4s1",
+        "title": "Fruits",
+        "words": []
+      },
+      {
+        "id": "c4s2",
+        "title": "Vegetables",
+        "words": []
+      },
+      {
+        "id": "c4s3",
+        "title": "Meat and poultry",
+        "words": []
+      },
+      {
+        "id": "c4s4",
+        "title": "Fish and seafood",
+        "words": []
+      },
+      {
+        "id": "c4s5",
+        "title": "Dairy products",
+        "words": []
+      },
+      {
+        "id": "c4s6",
+        "title": "Grains and carbohydrates",
+        "words": []
+      },
+      {
+        "id": "c4s7",
+        "title": "Herbs and spices",
+        "words": []
+      },
+      {
+        "id": "c4s8",
+        "title": "Condiments",
+        "words": []
+      },
+      {
+        "id": "c4s9",
+        "title": "Snacks",
+        "words": []
+      },
+      {
+        "id": "c4s10",
+        "title": "Desserts",
+        "words": []
+      },
+      {
+        "id": "c4s11",
+        "title": "Beverages",
+        "words": []
+      },
+      {
+        "id": "c4s12",
+        "title": "Alcoholic beverages",
+        "words": []
+      },
+      {
+        "id": "c4s13",
+        "title": "Meals",
+        "words": []
+      },
+      {
+        "id": "c4s14",
+        "title": "Ingredients",
+        "words": []
+      },
+      {
+        "id": "c4s15",
+        "title": "Cooking methods",
+        "words": []
+      },
+      {
+        "id": "c4s16",
+        "title": "Kitchen utensils",
+        "words": []
+      },
+      {
+        "id": "c4s17",
+        "title": "Restaurant terminology",
+        "words": []
+      },
+      {
+        "id": "c4s18",
+        "title": "Flavors and textures",
+        "words": []
+      },
+      {
+        "id": "c4s19",
+        "title": "Legumes and plant proteins",
+        "words": []
+      },
+      {
+        "id": "c4s20",
+        "title": "Prepared dishes",
+        "words": []
+      },
+      {
+        "id": "c4s21",
+        "title": "Cooking actions",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "c5",
+    "title": "Animals and nature",
+    "sections": [
+      {
+        "id": "c5s1",
+        "title": "Domestic animals",
+        "words": []
+      },
+      {
+        "id": "c5s2",
+        "title": "Farm animals",
+        "words": []
+      },
+      {
+        "id": "c5s3",
+        "title": "Wild animals",
+        "words": []
+      },
+      {
+        "id": "c5s4",
+        "title": "Marine animals",
+        "words": []
+      },
+      {
+        "id": "c5s5",
+        "title": "Birds",
+        "words": []
+      },
+      {
+        "id": "c5s6",
+        "title": "Insects",
+        "words": []
+      },
+      {
+        "id": "c5s7",
+        "title": "Reptiles",
+        "words": []
+      },
+      {
+        "id": "c5s8",
+        "title": "Plants",
+        "words": []
+      },
+      {
+        "id": "c5s9",
+        "title": "Flowers",
+        "words": []
+      },
+      {
+        "id": "c5s10",
+        "title": "Trees",
+        "words": []
+      },
+      {
+        "id": "c5s11",
+        "title": "Landscapes",
+        "words": []
+      },
+      {
+        "id": "c5s12",
+        "title": "Weather",
+        "words": []
+      },
+      {
+        "id": "c5s13",
+        "title": "Climate",
+        "words": []
+      },
+      {
+        "id": "c5s14",
+        "title": "Natural disasters",
+        "words": []
+      },
+      {
+        "id": "c5s15",
+        "title": "Environmental terminology",
+        "words": []
+      },
+      {
+        "id": "c5s16",
+        "title": "Amphibians",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "c6",
+    "title": "Home and everyday life",
+    "sections": [
+      {
+        "id": "c6s1",
+        "title": "Rooms",
+        "words": []
+      },
+      {
+        "id": "c6s2",
+        "title": "Furniture",
+        "words": []
+      },
+      {
+        "id": "c6s3",
+        "title": "Appliances",
+        "words": []
+      },
+      {
+        "id": "c6s4",
+        "title": "Household objects",
+        "words": []
+      },
+      {
+        "id": "c6s5",
+        "title": "Bedding",
+        "words": []
+      },
+      {
+        "id": "c6s6",
+        "title": "Cleaning supplies",
+        "words": []
+      },
+      {
+        "id": "c6s7",
+        "title": "Household chores",
+        "words": []
+      },
+      {
+        "id": "c6s8",
+        "title": "Tools",
+        "words": []
+      },
+      {
+        "id": "c6s9",
+        "title": "Building materials",
+        "words": []
+      },
+      {
+        "id": "c6s10",
+        "title": "Utilities",
+        "words": []
+      },
+      {
+        "id": "c6s11",
+        "title": "Daily routines",
+        "words": []
+      },
+      {
+        "id": "c6s12",
+        "title": "Parts of a house",
+        "words": []
+      },
+      {
+        "id": "c6s13",
+        "title": "Bathroom fixtures",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "c7",
+    "title": "Clothing and beauty",
+    "sections": [
+      {
+        "id": "c7s1",
+        "title": "Clothing",
+        "words": []
+      },
+      {
+        "id": "c7s2",
+        "title": "Footwear",
+        "words": []
+      },
+      {
+        "id": "c7s3",
+        "title": "Accessories",
+        "words": []
+      },
+      {
+        "id": "c7s4",
+        "title": "Jewelry",
+        "words": []
+      },
+      {
+        "id": "c7s5",
+        "title": "Fabrics",
+        "words": []
+      },
+      {
+        "id": "c7s6",
+        "title": "Patterns",
+        "words": []
+      },
+      {
+        "id": "c7s7",
+        "title": "Makeup",
+        "words": []
+      },
+      {
+        "id": "c7s8",
+        "title": "Skincare",
+        "words": []
+      },
+      {
+        "id": "c7s9",
+        "title": "Haircare",
+        "words": []
+      },
+      {
+        "id": "c7s10",
+        "title": "Hairstyles",
+        "words": []
+      },
+      {
+        "id": "c7s11",
+        "title": "Beauty treatments",
+        "words": []
+      },
+      {
+        "id": "c7s12",
+        "title": "Fashion terminology",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "c8",
+    "title": "Travel and transportation",
+    "sections": [
+      {
+        "id": "c8s1",
+        "title": "Countries",
+        "words": []
+      },
+      {
+        "id": "c8s2",
+        "title": "Cities",
+        "words": []
+      },
+      {
+        "id": "c8s3",
+        "title": "Geographical regions",
+        "words": []
+      },
+      {
+        "id": "c8s4",
+        "title": "Transportation",
+        "words": []
+      },
+      {
+        "id": "c8s5",
+        "title": "Vehicles",
+        "words": []
+      },
+      {
+        "id": "c8s6",
+        "title": "Roads",
+        "words": []
+      },
+      {
+        "id": "c8s7",
+        "title": "Traffic",
+        "words": []
+      },
+      {
+        "id": "c8s8",
+        "title": "Airports",
+        "words": []
+      },
+      {
+        "id": "c8s9",
+        "title": "Hotels",
+        "words": []
+      },
+      {
+        "id": "c8s10",
+        "title": "Public transportation",
+        "words": []
+      },
+      {
+        "id": "c8s11",
+        "title": "Travel documents",
+        "words": []
+      },
+      {
+        "id": "c8s12",
+        "title": "Tourism",
+        "words": []
+      },
+      {
+        "id": "c8s13",
+        "title": "Navigation",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "c9",
+    "title": "Shopping and finances",
+    "sections": [
+      {
+        "id": "c9s1",
+        "title": "Stores",
+        "words": []
+      },
+      {
+        "id": "c9s2",
+        "title": "Shopping terminology",
+        "words": []
+      },
+      {
+        "id": "c9s3",
+        "title": "Money",
+        "words": []
+      },
+      {
+        "id": "c9s4",
+        "title": "Banking",
+        "words": []
+      },
+      {
+        "id": "c9s5",
+        "title": "Payments",
+        "words": []
+      },
+      {
+        "id": "c9s6",
+        "title": "Prices",
+        "words": []
+      },
+      {
+        "id": "c9s7",
+        "title": "Discounts",
+        "words": []
+      },
+      {
+        "id": "c9s8",
+        "title": "Personal finances",
+        "words": []
+      },
+      {
+        "id": "c9s9",
+        "title": "Investments",
+        "words": []
+      },
+      {
+        "id": "c9s10",
+        "title": "Insurance",
+        "words": []
+      },
+      {
+        "id": "c9s11",
+        "title": "Taxes",
+        "words": []
+      },
+      {
+        "id": "c9s12",
+        "title": "Housing expenses",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "c10",
+    "title": "Education and work",
+    "sections": [
+      {
+        "id": "c10s1",
+        "title": "School subjects",
+        "words": []
+      },
+      {
+        "id": "c10s2",
+        "title": "School supplies",
+        "words": []
+      },
+      {
+        "id": "c10s3",
+        "title": "Academic terminology",
+        "words": []
+      },
+      {
+        "id": "c10s4",
+        "title": "Qualifications",
+        "words": []
+      },
+      {
+        "id": "c10s5",
+        "title": "Workplace terminology",
+        "words": []
+      },
+      {
+        "id": "c10s6",
+        "title": "Office supplies",
+        "words": []
+      },
+      {
+        "id": "c10s7",
+        "title": "Business",
+        "words": []
+      },
+      {
+        "id": "c10s8",
+        "title": "Employment",
+        "words": []
+      },
+      {
+        "id": "c10s9",
+        "title": "Management",
+        "words": []
+      },
+      {
+        "id": "c10s10",
+        "title": "Marketing",
+        "words": []
+      },
+      {
+        "id": "c10s11",
+        "title": "Sales",
+        "words": []
+      },
+      {
+        "id": "c10s12",
+        "title": "Customer service",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "c11",
+    "title": "Entertainment and social life",
+    "sections": [
+      {
+        "id": "c11s1",
+        "title": "Hobbies",
+        "words": []
+      },
+      {
+        "id": "c11s2",
+        "title": "Sports",
+        "words": []
+      },
+      {
+        "id": "c11s3",
+        "title": "Music",
+        "words": []
+      },
+      {
+        "id": "c11s4",
+        "title": "Musical instruments",
+        "words": []
+      },
+      {
+        "id": "c11s5",
+        "title": "Movies",
+        "words": []
+      },
+      {
+        "id": "c11s6",
+        "title": "Television",
+        "words": []
+      },
+      {
+        "id": "c11s7",
+        "title": "Books",
+        "words": []
+      },
+      {
+        "id": "c11s8",
+        "title": "Art",
+        "words": []
+      },
+      {
+        "id": "c11s9",
+        "title": "Dancing",
+        "words": []
+      },
+      {
+        "id": "c11s10",
+        "title": "Parties",
+        "words": []
+      },
+      {
+        "id": "c11s11",
+        "title": "Celebrations",
+        "words": []
+      },
+      {
+        "id": "c11s12",
+        "title": "Holidays",
+        "words": []
+      },
+      {
+        "id": "c11s13",
+        "title": "Nightlife",
+        "words": []
+      },
+      {
+        "id": "c11s14",
+        "title": "Dating",
+        "words": []
+      },
+      {
+        "id": "c11s15",
+        "title": "Humor",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "c12",
+    "title": "Technology and media",
+    "sections": [
+      {
+        "id": "c12s1",
+        "title": "Computers",
+        "words": []
+      },
+      {
+        "id": "c12s2",
+        "title": "Mobile phones",
+        "words": []
+      },
+      {
+        "id": "c12s3",
+        "title": "Internet",
+        "words": []
+      },
+      {
+        "id": "c12s4",
+        "title": "Social media",
+        "words": []
+      },
+      {
+        "id": "c12s5",
+        "title": "Photography",
+        "words": []
+      },
+      {
+        "id": "c12s6",
+        "title": "Video",
+        "words": []
+      },
+      {
+        "id": "c12s7",
+        "title": "Messaging",
+        "words": []
+      },
+      {
+        "id": "c12s8",
+        "title": "Software",
+        "words": []
+      },
+      {
+        "id": "c12s9",
+        "title": "Artificial intelligence",
+        "words": []
+      },
+      {
+        "id": "c12s10",
+        "title": "News and journalism",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "c13",
+    "title": "Society and current affairs",
+    "sections": [
+      {
+        "id": "c13s1",
+        "title": "Government",
+        "words": []
+      },
+      {
+        "id": "c13s2",
+        "title": "Politics",
+        "words": []
+      },
+      {
+        "id": "c13s3",
+        "title": "Elections",
+        "words": []
+      },
+      {
+        "id": "c13s4",
+        "title": "Law",
+        "words": []
+      },
+      {
+        "id": "c13s5",
+        "title": "Crime",
+        "words": []
+      },
+      {
+        "id": "c13s6",
+        "title": "Justice",
+        "words": []
+      },
+      {
+        "id": "c13s7",
+        "title": "Economics",
+        "words": []
+      },
+      {
+        "id": "c13s8",
+        "title": "International relations",
+        "words": []
+      },
+      {
+        "id": "c13s9",
+        "title": "Immigration",
+        "words": []
+      },
+      {
+        "id": "c13s10",
+        "title": "Religion",
+        "words": []
+      },
+      {
+        "id": "c13s11",
+        "title": "Culture",
+        "words": []
+      },
+      {
+        "id": "c13s12",
+        "title": "History",
+        "words": []
+      },
+      {
+        "id": "c13s13",
+        "title": "Science",
+        "words": []
+      },
+      {
+        "id": "c13s14",
+        "title": "Social issues",
+        "words": []
+      },
+      {
+        "id": "c13s15",
+        "title": "Emergencies",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "c14",
+    "title": "Descriptive vocabulary",
+    "sections": [
+      {
+        "id": "c14s1",
+        "title": "Size",
+        "words": []
+      },
+      {
+        "id": "c14s2",
+        "title": "Quantity",
+        "words": []
+      },
+      {
+        "id": "c14s3",
+        "title": "Quality",
+        "words": []
+      },
+      {
+        "id": "c14s4",
+        "title": "Weight",
+        "words": []
+      },
+      {
+        "id": "c14s5",
+        "title": "Speed",
+        "words": []
+      },
+      {
+        "id": "c14s6",
+        "title": "Distance",
+        "words": []
+      },
+      {
+        "id": "c14s7",
+        "title": "Temperature",
+        "words": []
+      },
+      {
+        "id": "c14s8",
+        "title": "Age",
+        "words": []
+      },
+      {
+        "id": "c14s9",
+        "title": "Condition",
+        "words": []
+      },
+      {
+        "id": "c14s10",
+        "title": "Appearance",
+        "words": []
+      },
+      {
+        "id": "c14s11",
+        "title": "Texture",
+        "words": []
+      },
+      {
+        "id": "c14s12",
+        "title": "Sound",
+        "words": []
+      },
+      {
+        "id": "c14s13",
+        "title": "Frequency",
+        "words": []
+      },
+      {
+        "id": "c14s14",
+        "title": "Intensity",
+        "words": []
+      },
+      {
+        "id": "c14s15",
+        "title": "Similarities and differences",
+        "words": []
+      },
+      {
+        "id": "c14s16",
+        "title": "Opinions",
+        "words": []
+      },
+      {
+        "id": "c14s17",
+        "title": "Abstract concepts",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "c15",
+    "title": "Grammatical vocabulary",
+    "sections": [
+      {
+        "id": "c15s1",
+        "title": "Personal pronouns",
+        "words": []
+      },
+      {
+        "id": "c15s2",
+        "title": "Possessive pronouns",
+        "words": []
+      },
+      {
+        "id": "c15s3",
+        "title": "Demonstratives",
+        "words": []
+      },
+      {
+        "id": "c15s4",
+        "title": "Articles",
+        "words": []
+      },
+      {
+        "id": "c15s5",
+        "title": "Prepositions",
+        "words": []
+      },
+      {
+        "id": "c15s6",
+        "title": "Conjunctions",
+        "words": []
+      },
+      {
+        "id": "c15s7",
+        "title": "Relative pronouns",
+        "words": []
+      },
+      {
+        "id": "c15s8",
+        "title": "Adverbs of time",
+        "words": []
+      },
+      {
+        "id": "c15s9",
+        "title": "Adverbs of place",
+        "words": []
+      },
+      {
+        "id": "c15s10",
+        "title": "Adverbs of manner",
+        "words": []
+      },
+      {
+        "id": "c15s11",
+        "title": "Adverbs of frequency",
+        "words": []
+      },
+      {
+        "id": "c15s12",
+        "title": "Adverbs of quantity",
+        "words": []
+      },
+      {
+        "id": "c15s13",
+        "title": "Indefinite words",
+        "words": []
+      },
+      {
+        "id": "c15s14",
+        "title": "Connecting words",
+        "words": []
+      },
+      {
+        "id": "c15s15",
+        "title": "Transitional expressions",
+        "words": []
+      },
+      {
+        "id": "c15s16",
+        "title": "Interjections",
+        "words": []
+      },
+      {
+        "id": "c15s17",
+        "title": "Object pronouns",
+        "words": []
+      },
+      {
+        "id": "c15s18",
+        "title": "Possessive adjectives",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "c16",
+    "title": "Colloquial Spanish",
+    "sections": [
+      {
+        "id": "c16s1",
+        "title": "Everyday slang",
+        "words": []
+      },
+      {
+        "id": "c16s2",
+        "title": "Regional slang",
+        "words": []
+      },
+      {
+        "id": "c16s3",
+        "title": "Terms of affection",
+        "words": []
+      },
+      {
+        "id": "c16s4",
+        "title": "Compliments",
+        "words": []
+      },
+      {
+        "id": "c16s5",
+        "title": "Insults",
+        "words": []
+      },
+      {
+        "id": "c16s6",
+        "title": "Profanity",
+        "words": []
+      },
+      {
+        "id": "c16s7",
+        "title": "Idioms",
+        "words": []
+      },
+      {
+        "id": "c16s8",
+        "title": "Figurative expressions",
+        "words": []
+      },
+      {
+        "id": "c16s9",
+        "title": "Conversational fillers",
+        "words": []
+      },
+      {
+        "id": "c16s10",
+        "title": "Social media abbreviations",
+        "words": []
+      },
+      {
+        "id": "c16s11",
+        "title": "Music and lyrical expressions",
+        "words": []
+      },
+      {
+        "id": "c16s12",
+        "title": "Double meanings",
+        "words": []
+      }
+    ]
+  },
+  {
+    "id": "c17",
+    "title": "Verbs",
+    "sections": [
+      {
+        "id": "c17s1",
+        "title": "Essential verbs",
+        "words": []
+      },
+      {
+        "id": "c17s2",
+        "title": "Movement verbs",
+        "words": []
+      },
+      {
+        "id": "c17s3",
+        "title": "Communication verbs",
+        "words": []
+      },
+      {
+        "id": "c17s4",
+        "title": "Mental and cognitive verbs",
+        "words": []
+      },
+      {
+        "id": "c17s5",
+        "title": "Emotional and relationship verbs",
+        "words": []
+      },
+      {
+        "id": "c17s6",
+        "title": "Daily activity verbs",
+        "words": []
+      },
+      {
+        "id": "c17s7",
+        "title": "Physical action verbs",
+        "words": []
+      },
+      {
+        "id": "c17s8",
+        "title": "Sensory verbs",
+        "words": []
+      },
+      {
+        "id": "c17s9",
+        "title": "Transactional verbs",
+        "words": []
+      },
+      {
+        "id": "c17s10",
+        "title": "Work and achievement verbs",
+        "words": []
+      },
+      {
+        "id": "c17s11",
+        "title": "Change and process verbs",
+        "words": []
+      },
+      {
+        "id": "c17s12",
+        "title": "Health and biological verbs",
+        "words": []
+      },
+      {
+        "id": "c17s13",
+        "title": "Social and recreational verbs",
+        "words": []
+      },
+      {
+        "id": "c17s14",
+        "title": "Verb structure categories",
+        "words": []
+      }
+    ]
+  }
+]
